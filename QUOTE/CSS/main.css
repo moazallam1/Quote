@@ -1,0 +1,39 @@
+
+body{
+    font-family: Impact;
+}
+
+#home{
+    background-image: url(../IMAGES/paper-texture-winter-color.jpg);
+background-position: center;
+background-size: cover;
+
+
+
+h1 {
+    font-size: 80px;
+    font-family: Impact;
+}
+
+p {
+    font-size: 35px;
+}
+button {
+    width: 250px;
+    height: 80px;
+    background-color:rgba(0, 128, 128, 0.557);
+    color: white;
+
+    &:hover{
+        background-color: teal;
+        color: black;
+    }
+}
+
+
+}
+
+
+#author{
+    color: teal;
+}
